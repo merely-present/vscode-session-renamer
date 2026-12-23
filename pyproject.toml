@@ -1,0 +1,11 @@
+[project]
+name = "vscode-session-renamer"
+version = "0.1.0"
+description = "Rename a repo folder and rebind its VS Code Copilot agent sessions to the new path while VS Code is closed"
+readme = "README.md"
+license = {text = "WTFPL"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+vscode-session-renamer = "rename_repo_with_chats:main"
